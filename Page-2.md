@@ -1,1 +1,1 @@
-This is another page that should link to the other [[Home|Home Page]]
+This is another page that should link to the other [[Home Page|Home]]
