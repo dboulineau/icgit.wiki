@@ -1,1 +1,1 @@
-This is another page that should link to the other one
+This is another page that should link to the other <Home>
